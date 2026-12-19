@@ -42,3 +42,12 @@ main.home-main{max-width:1140px}
 .category-section h3{font-family:Arial,sans-serif;color:var(--accent);font-size:1.3rem;margin-bottom:4px}
 .category-section .category-intro{color:var(--muted);margin:0 0 16px}
 
+
+/* AdSense-readiness + mobile polish (2026-12-19): no layout shift, tap targets, no horizontal scroll */
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:hidden}
+img{max-width:100%}
+nav a{display:inline-block;padding:6px 2px}
+footer a{display:inline-block;padding:4px 2px}
+.article p,.article li{overflow-wrap:break-word}
+@media(max-width:640px){main{padding:20px 16px}.article h1{font-size:1.6rem}nav a{margin:0 6px}}
